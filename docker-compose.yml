@@ -18,7 +18,7 @@ services:
     environment:
       DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-buggytrip}
       DB_USERNAME: ${POSTGRES_USER:-buggytrip}
-      DB_PASSWORD: ${POSTGRES_PASSWORD:-buggytrip}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:-buggytrip-local}
       JWT_SECRET: ${JWT_SECRET:-change-me-local-secret-at-least-32-bytes-123456}
       JWT_EXPIRATION_SECONDS: ${JWT_EXPIRATION_SECONDS:-3600}
       LOG_FILE: ${LOG_FILE:-/app/logs/buggytrip.log}

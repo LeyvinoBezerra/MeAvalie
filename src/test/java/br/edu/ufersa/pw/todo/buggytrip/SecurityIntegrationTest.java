@@ -26,6 +26,18 @@ class SecurityIntegrationTest extends IntegrationTestBase {
     }
 
     @Test
+    void listagemDeUsuariosExigeAutenticacao() {
+        var r = http.getForEntity("/api/v1/users", String.class);
+        assertEquals(HttpStatus.FORBIDDEN, r.getStatusCode());
+    }
+
+    @Test
+    void exclusaoDeUsuarioExigeAutenticacao() {
+        var r = http.exchange("/api/v1/users/1", HttpMethod.DELETE, HttpEntity.EMPTY, String.class);
+        assertEquals(HttpStatus.FORBIDDEN, r.getStatusCode());
+    }
+
+    @Test
     void openApiPublico() {
         var r = http.getForEntity("/v3/api-docs", String.class);
         assertEquals(HttpStatus.OK, r.getStatusCode());

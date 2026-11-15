@@ -58,7 +58,7 @@ public class UsuarioController {
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void remover(@PathVariable("id") Long usuarioId, Authentication authentication) {
-        requireOwnerOrAdmin(usuarioId, authentication);
+        requireAdministrator(authentication);
         usuarioService.remover(usuarioId);
     }
 

@@ -116,7 +116,7 @@ A média dos sete critérios é calculada pela aplicação. O banco também impe
 | GET | `/api/v1/users/{id}` | JWT: próprio/ADMIN |
 | GET | `/api/v1/users` | ADMIN |
 | PUT | `/api/v1/users/{id}` | JWT: próprio/ADMIN |
-| DELETE | `/api/v1/users/{id}` | JWT: próprio/ADMIN |
+| DELETE | `/api/v1/users/{id}` | JWT: ADMIN |
 | GET | `/api/v1/avaliacoes` | JWT |
 | GET | `/api/v1/avaliacoes/{id}` | JWT |
 | POST | `/api/v1/avaliacoes` | JWT |
